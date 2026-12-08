@@ -54,6 +54,7 @@ Projetos com código-fonte completo, cada um em um repositório próprio:
 | Projeto | Descrição | Repositório |
 |---|---|---|
 | 🚌 Harmonização BOD-TMA | Padronização de milhares de planilhas de transporte com layouts diferentes para o schema do SIA, usando Python | [BOD-TMA](https://github.com/antonioagf466/BOD-TMA) |
+| 📑 Renovações de Contratos no Aplicativo DOE| Pipeline diário que lê o Diário Oficial, identifica renovações e termos aditivos com um agente do Copilot Studio e consolida tudo em JSON para o Power BI, usando Python e Power Automate | [renovacoes_contratos](https://github.com/antonioagf466/renovacoes_contratos) |
 
 ---
 
