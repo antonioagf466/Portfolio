@@ -53,7 +53,7 @@ Projetos com código-fonte completo, cada um em um repositório próprio:
 
 | Projeto | Descrição | Repositório |
 |---|---|---|
-| 🚌 Harmonização BOD-TMA | Padronização de milhares de planilhas de transporte com layouts diferentes para o schema do SIA, usando Python | 🔜 [BOD-TMA](https://github.com/antonioagf466/BOD-TMA) |
+| 🚌 Harmonização BOD-TMA | Padronização de milhares de planilhas de transporte com layouts diferentes para o schema do SIA, usando Python | [BOD-TMA](https://github.com/antonioagf466/BOD-TMA) |
 
 ---
 
